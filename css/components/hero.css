@@ -7,7 +7,7 @@
 
   height: 500px;
   position: relative;
-  border: 20px;
+  border-radius: 20px;
 }
 
 .hero-overlay {
